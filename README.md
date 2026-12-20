@@ -1,41 +1,41 @@
-# 🌌 Amir Mahdi Molaie
+# 👨‍💻 Amir Mahdi Molaie
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1020,50:14213D,100:087E8B&height=190&section=header&text=AMIR%20MAHDI%20MOLAIE&fontSize=36&fontColor=FFFFFF&fontAlignY=42&desc=AI%20%7C%20PYTHON%20%7C%20SOFTWARE%20ENGINEERING&descAlignY=65&descSize=14" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=200&color=0:0B1020,50:172554,100:0891B2&text=AMIR%20MAHDI%20MOLAIE&fontSize=38&fontColor=FFFFFF&fontAlignY=40&desc=AI%20%7C%20PYTHON%20%7C%20SOFTWARE%20ENGINEERING&descAlignY=62&descSize=15" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Building+Software+Solutions;Exploring+Artificial+Intelligence;Learning+%7C+Building+%7C+Improving" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+with+Python;Engineering+Practical+Software;Learning+%7C+Building+%7C+Evolving" />
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-AmirMahdiMolaie-111827?style=flat-square&logo=github)](https://github.com/AmirMahdiMolaie)
-![Focus](https://img.shields.io/badge/Focus-AI%20%26%20Software-0891B2?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Always%20Learning-0F766E?style=flat-square)
+[![GitHub](https://img.shields.io/badge/GitHub-AmirMahdiMolaie-0B1020?style=for-the-badge&logo=github)](https://github.com/AmirMahdiMolaie)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me | درباره من
+## ✦ About Me | درباره من
 
-I'm an aspiring developer interested in Artificial Intelligence, Python, and Software Engineering.
+I'm Amir Mahdi, a developer focused on **Artificial Intelligence, Python, and Software Engineering**.
 
-I enjoy turning ideas into practical software projects, exploring intelligent systems, and continuously improving my technical skills.
+I enjoy exploring intelligent systems, building practical applications, and turning ideas into working software.
 
-به توسعه نرم‌افزارهای کاربردی، هوش مصنوعی و حل مسائل واقعی با برنامه‌نویسی علاقه‌مندم. تمرکزم روی یادگیری عمیق‌تر و ساخت پروژه‌های واقعی است.
+من به ساخت نرم‌افزارهای کاربردی، توسعه سیستم‌های هوشمند و یادگیری عمیق مفاهیم مهندسی نرم‌افزار علاقه‌مندم.
 
 ---
 
-## ⚡ Areas of Interest | حوزه‌های علاقه
+## ✦ Technical Interests
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 Artificial Intelligence
+### 🤖 AI & Machine Learning
+
 - Machine Learning
+- Deep Learning
 - Intelligent Applications
 - AI-powered Systems
 
@@ -43,8 +43,10 @@ I enjoy turning ideas into practical software projects, exploring intelligent sy
 <td width="50%" valign="top">
 
 ### 🐍 Python Development
+
 - Python Programming
 - Backend Development
+- API Development
 - Automation
 
 </td>
@@ -53,16 +55,20 @@ I enjoy turning ideas into practical software projects, exploring intelligent sy
 <td width="50%" valign="top">
 
 ### ⚙️ Software Engineering
+
 - Application Development
-- Problem Solving
 - Software Architecture
+- Problem Solving
+- System Design
 
 </td>
 <td width="50%" valign="top">
 
 ### 🌐 Web Technologies
+
+- TypeScript
+- React & Next.js
 - Modern Web Applications
-- Frontend Development
 - API Integration
 
 </td>
@@ -71,75 +77,85 @@ I enjoy turning ideas into practical software projects, exploring intelligent sy
 
 ---
 
-## 🛠️ Technologies & Tools
+## ✦ Tech Stack
 
 <div align="center">
 
-### Programming Languages
+**Languages**
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,cs&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript&theme=dark" />
 
-### Frameworks & Development
+<br/>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,tailwind&theme=dark" />
+**AI & Machine Learning**
 
-### Tools
+<img src="https://skillicons.dev/icons?i=pytorch&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker&theme=dark" />
+<br/>
+
+**Web & Backend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,fastapi&theme=dark" />
+
+<br/>
+
+**Development Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,prisma&theme=dark" />
 
 </div>
 
 ---
 
-## 🚀 Featured Projects | پروژه‌های شاخص
+## ✦ Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-### 🔹 Directo
+### 🚀 Directo
 
-AI-powered sales assistant and order management platform.
+**AI-Powered Sales Assistant & Order Management**
 
-A project focused on intelligent customer communication and automating online shop workflows.
+An intelligent platform designed to automate customer communication and streamline online shop operations.
 
-**Focus:** AI · Automation · CRM
+`Artificial Intelligence` `Automation` `CRM`
 
-</td>
-<td width="50%" valign="top">
+<br/>
 
-### 🔹 Teraaz AI
+### 📊 Teraaz AI
 
-AI-powered financial control and risk intelligence platform.
+**AI-Powered Financial Control & Risk Intelligence**
 
-Focused on financial data analysis and identifying potential inconsistencies.
+A platform focused on financial data analysis, monitoring, and identifying potential inconsistencies.
 
-**Focus:** AI · Data Analysis · Financial Intelligence
+`AI` `Data Analysis` `Financial Intelligence`
 
-</td>
-</tr>
-</table>
+</div>
 
-*Both projects are currently under private development.*
+> Both projects are currently under private development.
 
 ---
 
-## 📚 Currently Learning
+## ✦ Currently Exploring
 
 - Artificial Intelligence & Machine Learning
-- Python Development
-- Software Engineering Principles
-- Building Practical AI Applications
+- Deep Learning
+- Python Software Development
+- Backend Engineering
+- Software Architecture
 
 ---
 
-## 📊 GitHub Overview
+## ✦ GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AmirMahdiMolaie&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&icon_color=22D3EE&text_color=CBD5E1" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AmirMahdiMolaie&show_icons=true&hide_border=true&bg_color=0B1020&title_color=22D3EE&icon_color=22D3EE&text_color=CBD5E1&theme=tokyonight" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmirMahdiMolaie&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=CBD5E1" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmirMahdiMolaie&layout=compact&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=CBD5E1&theme=tokyonight" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=AmirMahdiMolaie&bg_color=0B1020&color=22D3EE&line=0891B2&point=FFFFFF&area=true&hide_border=true" />
 
 </div>
 
@@ -147,10 +163,10 @@ Focused on financial data analysis and identifying potential inconsistencies.
 
 <div align="center">
 
-### 💡 Learn. Build. Evolve.
+### ✦ Learn. Build. Evolve.
 
-*Building today, improving tomorrow.*
+**Turning ideas into intelligent solutions.**
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:087E8B,100:0B1020&height=65&section=footer" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=75&color=0:0891B2,100:0B1020&section=footer" />
 
 </div>
